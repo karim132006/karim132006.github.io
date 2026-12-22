@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a0a10">
+<title>Karim Mohamed — Software Developer</title>
+<meta name="description" content="Karim Mohamed's portfolio. Explore classroom apps, QR and NFC attendance systems, and an interactive pathfinding demo.">
+<meta property="og:title" content="Karim Mohamed — Software Developer">
+<meta property="og:image" content="https://karim132006.github.io/assets/cover.png">
+<link rel="icon" href="assets/mark.svg"><link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script><script defer src="maze.js"></script>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+<symbol id="world" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></symbol>
+<symbol id="redo" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 4q0-2-3-2H5Q2 2 2 5v7q0 3 3 3"/></symbol>
+</svg>
+<a href="#home" class="skip" data-ar="تخطي القائمة">Skip to content</a>
+<header><div class="wrap top">
+<a class="brand" href="#home" dir="ltr"><img src="assets/mark.svg" width="34" height="34" alt=""> Karim<span>.</span></a>
+<nav id="nav">
+<a href="#home" data-ar="الرئيسية">Home</a><a href="#about" data-ar="عنّي">About</a><a href="#projects" data-ar="المشاريع">Projects</a><a href="#experience" data-ar="الخبرة">Experience</a><a href="#skills" data-ar="المهارات">Skills</a>
+<a href="#connect" class="mobile" data-ar="تواصل معي">Get in touch</a></nav>
+<div class="actions"><button id="lang"><svg><use href="#world"/></svg><span lang="ar">العربية</span></button>
+<a class="talk" href="#connect"><span data-ar="تواصل معي">Get in touch</span> <svg><use href="#out"/></svg></a>
+<button id="menu" aria-expanded="false" aria-label="Menu" aria-controls="nav"><i></i><i></i></button></div>
+</div></header>
+<main>
+<section id="home"><div class="wrap hero">
+<div class="intro"><div class="eyebrow"><i class="light"></i><span data-ar="مطوّر برمجيات">Software developer</span></div>
+<h1><span data-ar="كريم">Karim</span><br><em data-ar="محمد">Mohamed</em><b>.</b></h1>
+<p data-ar="بطوّر تطبيقات للويب والموبايل بتسهّل تسجيل الحضور، وأدوات تفاعلية بتوضّح إزاي الخوارزميات بتشتغل.">I build web and mobile apps for the classroom and interactive tools that show how algorithms work.</p>
+<div class="cta"><a class="primary" href="#projects"><span data-ar="شوف مشاريعي">View projects</span><svg><use href="#down"/></svg></a>
+<a class="ghost" href="https://github.com/karim132006"><img src="assets/icons/github.svg" alt="">GitHub</a></div></div>
+<figure><canvas width="1400" height="1100" id="board" role="img" aria-label="An isometric maze with a highlighted shortest path"></canvas>
+<figcaption><div class="solver" dir="ltr"><span class="signal"></span><span id="metric" aria-live="polite"></span></div><button id="new"><svg><use href="#redo"/></svg><span data-ar="متاهة جديدة">New maze</span></button></figcaption>
+</figure></div></section>
+<div class="stack"><div class="wrap" id="tech"></div></div>
+<section class="wrap block" id="about"><div class="split"><div><div class="kicker" data-ar="٠١ / نبذة">01 / About</div><h2 data-ar="عنّي">About me</h2></div>
+<div><p class="lead" data-ar="أنا كريم محمد، طالب في جامعة الصالحية الجديدة. ببدأ بمشكلة بقابلها في المحاضرة وبجرّب أكتر من طريقة لحلها.">I’m Karim Mohamed, a student at El Salehya El Gadidah University. I start with problems I see in class and build different ways to solve them.</p>
+<p data-ar="في مشروعات الحضور جرّبت إن الدكتور يعرض رمز QR، وإن الطالب يعرض رمز لمدة دقيقة، وإن المدرّج يشغّل النظام على شبكة محلية. وفي مشروع المتاهة حوّلت خطوات البحث لحركة تقدر توقفها وتقارنها.">I’ve explored three ways to take attendance, from a projected QR code to a student pass and a private classroom network. For Maze Explorer, I turned the steps of a search algorithm into something you can pause and compare.</p>
+<a class="textlink" href="https://www.linkedin.com/in/karim-mohamed-82720a36b/">LinkedIn <svg><use href="#out"/></svg></a></div></div></section>
+<section class="wrap block" id="projects"><div class="kicker" data-ar="٠٢ / أعمالي">02 / Portfolio</div><h2 data-ar="مشاريع مختارة">Selected projects</h2><div id="cards"></div></section>
+<section class="wrap block split" id="experience"><div><div class="kicker" data-ar="٠٣ / التطبيق العملي">03 / Hands-on work</div><h2 data-ar="خبرتي في المشاريع">Project<br> experience</h2></div><div id="timeline"></div></section>
+<section class="wrap block" id="skills"><div class="kicker" data-ar="٠٤ / الأدوات">04 / Toolkit</div><h2 data-ar="مهارات وأدوات">Skills & tools</h2><div id="groups"></div></section>
+<section id="connect"><div class="wrap block"><div class="kicker" data-ar="٠٥ / تواصل">05 / Contact</div><h2 data-ar="نتكلم؟">Let’s connect.</h2>
+<div class="socials"><a href="https://t.me/mohamedkarim2006"><img src="assets/icons/telegram.svg" alt="">Telegram<svg><use href="#out"/></svg></a><a href="https://www.linkedin.com/in/karim-mohamed-82720a36b/"><strong>in</strong>LinkedIn<svg><use href="#out"/></svg></a><a href="https://github.com/karim132006"><img src="assets/icons/github.svg" alt="">GitHub<svg><use href="#out"/></svg></a><button id="discord" title="Copy Discord username"><img src="assets/icons/discord.svg" alt=""><span dir="ltr" aria-live="polite">karim132006</span><svg><use href="#copy"/></svg></button></div>
+<footer><span dir="ltr">© <span id="year"></span> Karim Mohamed</span><a href="#home"><span data-ar="لأعلى">Back to top</span> ↑</a></footer></div></section>
+</main></body></html>
+
+
